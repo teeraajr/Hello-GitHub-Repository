@@ -873,5 +873,82 @@ footer {
   }
 }
 
+/* About Me Redesign */
+
+.about-section {
+  padding: 70px 35px !important;
+}
+
+.about-label {
+  color: #a07850;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 38px;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.about-text h3,
+.about-highlights h3 {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.about-highlights {
+  background-color: #f8f7f3;
+  padding: 28px;
+  border-radius: 8px;
+}
+
+.about-highlights ul {
+  padding-left: 20px;
+  color: #666666;
+  line-height: 2.2;
+}
+
+.about-quote {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #dedbd3;
+  color: #a07850;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-section {
+    padding: 45px 20px !important;
+  }
+
+  .about-section h2 {
+    font-size: 30px;
+  }
+}
+
 
 
