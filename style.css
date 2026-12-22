@@ -1,53 +1,27 @@
+
+/* General Website Design */
+
 body {
     background-color: #f5f5f5;
     font-family: Arial, sans-serif;
     margin: 0;
-    padding: 40px 20px;
+    padding: 0;
     color: #333333;
 }
 
-.container {
-    max-width: 800px;
-    margin: 0 auto;
-    background-color: white;
-    padding: 40px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-}
+/* Navigation Bar */
 
-h1 {
-    color: #1a1a1a;
-    text-align: center;
-    font-size: 40px;
-}
-
-h2 {
-    color: #444444;
-    margin-top: 30px;
-}
-
-p {
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-li {
-    font-size: 17px;
-    margin-bottom: 10px;
-}
 .navbar {
-    max-width: 1100px;
-    margin: 0 auto 30px auto;
-    padding: 15px 25px;
     background-color: white;
-    border-radius: 10px;
+    padding: 20px 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
 .logo {
-    font-size: 20px;
+    font-size: 22px;
     font-weight: bold;
     color: #222222;
 }
@@ -69,6 +43,20 @@ li {
 .nav-links a:hover {
     color: #0077cc;
 }
+
+/* Main Content */
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Home Section */
+
 .hero {
     text-align: center;
     padding: 60px 20px;
@@ -83,7 +71,7 @@ li {
 
 .hero h1 {
     font-size: 42px;
-    margin-bottom: 15px;
+    color: #222222;
 }
 
 .hero h2 {
@@ -92,9 +80,10 @@ li {
 }
 
 .hero p {
-    max-width: 650px;
-    margin: 20px auto;
+    line-height: 1.8;
 }
+
+/* Buttons */
 
 .hero-buttons {
     margin-top: 30px;
@@ -116,9 +105,8 @@ li {
     border: 1px solid #222222;
 }
 
-.btn:hover {
-    opacity: 0.75;
-}
+/* About Section */
+
 .about-section {
     padding: 40px 20px;
     margin-top: 30px;
@@ -126,12 +114,6 @@ li {
 
 .about-section h2 {
     font-size: 32px;
-    margin-bottom: 25px;
-}
-
-.about-section h3 {
-    font-size: 21px;
-    margin-top: 25px;
 }
 
 .about-section p {
@@ -145,3 +127,43 @@ li {
     background-color: #f5f5f5;
     font-style: italic;
 }
+
+/* Other Sections */
+
+#writing,
+#projects,
+#contact {
+    padding: 35px 20px;
+    border-top: 1px solid #eeeeee;
+}
+
+section {
+    scroll-margin-top: 30px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .container {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
