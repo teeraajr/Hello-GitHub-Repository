@@ -69,3 +69,53 @@ li {
 .nav-links a:hover {
     color: #0077cc;
 }
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.intro {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #777777;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #222222;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #222222;
+    border: 1px solid #222222;
+}
+
+.btn:hover {
+    opacity: 0.75;
+}
