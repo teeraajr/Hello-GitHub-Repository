@@ -351,3 +351,39 @@ section {
     line-height: 1.8;
 }
 
+/* Poetry Page */
+
+.poetry-page {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.poetry-page h1 {
+    font-size: 40px;
+}
+
+.poem {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+}
+
+.poem h2 {
+    font-size: 26px;
+}
+
+.poem-text {
+    font-size: 18px;
+    line-height: 2;
+    color: #444444;
+    margin-top: 25px;
+}
+
+.poem-author {
+    text-align: right;
+    font-style: italic;
+    margin-top: 30px;
+}
+
