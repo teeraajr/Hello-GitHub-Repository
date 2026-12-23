@@ -950,5 +950,33 @@ footer {
   }
 }
 
+/* Social Media Links */
+.social-links {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.social-links h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.social-links a {
+  display: inline-block;
+  margin: 7px;
+  padding: 10px 20px;
+  color: #292929;
+  text-decoration: none;
+  border: 1px solid #d8d3c9;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: #292929;
+  color: #ffffff;
+  border-color: #292929;
+}
+
 
 
