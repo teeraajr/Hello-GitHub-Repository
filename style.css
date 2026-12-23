@@ -978,35 +978,24 @@ footer {
   border-color: #292929;
 }
 
-/* About Me Photographs */
 .about-photos {
   display: flex;
-  flex-direction: column;
-  gap: 20px;
-  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+  align-items: flex-start;
 }
 
 .profile-photo {
-  width: 100%;
-  max-width: 320px;
-  height: 360px;
+  width: 180px;
+  height: 220px;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: 10px;
 }
 
 .reading-photo {
-  width: 100%;
-  max-width: 320px;
-  height: 240px;
+  width: 180px;
+  height: 220px;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: 10px;
 }
-
-@media (max-width: 650px) {
-  .about-photos {
-    margin-bottom: 25px;
-  }
-}
-
-
-
