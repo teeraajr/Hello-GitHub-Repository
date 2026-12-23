@@ -978,5 +978,35 @@ footer {
   border-color: #292929;
 }
 
+/* About Me Photographs */
+.about-photos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.profile-photo {
+  width: 100%;
+  max-width: 320px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.reading-photo {
+  width: 100%;
+  max-width: 320px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 650px) {
+  .about-photos {
+    margin-bottom: 25px;
+  }
+}
+
 
 
