@@ -999,3 +999,44 @@ footer {
   object-fit: cover;
   border-radius: 10px;
 }
+
+/* Final About Section Layout */
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+.about-photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.about-photos img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.projects-section,
+.contact-section {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 650px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-photos img {
+        width: calc(50% - 8px);
+        height: 190px;
+    }
+}
