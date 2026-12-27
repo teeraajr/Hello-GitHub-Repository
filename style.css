@@ -1199,3 +1199,67 @@ body {
 .footer p {
     color: #ffffff !important;
 }
+
+/* Final Writing and Projects Layout */
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.writing-section,
+.projects-section,
+.contact-section {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+.writing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.writing-card,
+.project-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.projects-section h2,
+.writing-section h2 {
+    text-align: center;
+}
+
+@media (max-width: 750px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .writing-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
