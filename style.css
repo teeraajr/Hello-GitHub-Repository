@@ -1184,3 +1184,18 @@ body {
         height: 190px;
     }
 }
+
+/* Footer Text Correction */
+.footer {
+    background-color: #292929 !important;
+    color: #ffffff !important;
+    text-align: center;
+    padding: 35px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer h3,
+.footer p {
+    color: #ffffff !important;
+}
